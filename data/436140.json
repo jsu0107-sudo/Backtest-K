@@ -6,7 +6,7 @@
   "asset_type": "etf",
   "category": "채권",
   "currency": "KRW",
-  "description": "순자산 상위 ETF #59 (수집 시점 시가총액 기준)",
+  "description": "순자산 상위 ETF #60 (수집 시점 시가총액 기준)",
   "listing_date": "2022-08-05",
   "listing_date_source": "한국예탁결제원 SEIBro",
   "data_as_of": "2026-12-08",
@@ -45,11 +45,11 @@
       "상업적 서비스 전 데이터 제공자 이용조건과 재배포 권한을 다시 확인해야 합니다."
     ]
   },
-  "universe_rank": 59,
-  "market_value_krw_100m": 11887.0,
+  "universe_rank": 60,
+  "market_value_krw_100m": 11879.0,
   "latest_raw_close": {
     "date": "2026-12-08",
-    "close": 110190.0
+    "close": 110110.0
   },
   "recent_raw_closes": [
     {
@@ -90,7 +90,7 @@
     },
     {
       "date": "2026-12-08",
-      "close": 110190.0
+      "close": 110110.0
     }
   ],
   "monthly_returns": [
@@ -403,7 +403,7 @@
   ],
   "month_end_quality": {
     "version": 1,
-    "checked_as_of": "2026-12-08",
+    "checked_as_of": "2026-12-09",
     "calendar": "XKRX",
     "calendar_source": "exchange_calendars 4.13.2",
     "expected_complete_month": "2026-11",
@@ -434,7 +434,7 @@
   "krw_comparable": true,
   "refresh": {
     "status": "collected",
-    "attempted_as_of": "2026-12-08",
+    "attempted_as_of": "2026-12-09",
     "observation_as_of": "2026-12-08",
     "expected_complete_month": "2026-11",
     "usable_last_month": "2026-11"
