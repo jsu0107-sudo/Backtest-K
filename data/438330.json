@@ -6,10 +6,10 @@
   "asset_type": "etf",
   "category": "채권",
   "currency": "KRW",
-  "description": "순자산 상위 ETF #139 (수집 시점 시가총액 기준)",
+  "description": "순자산 상위 ETF #138 (수집 시점 시가총액 기준)",
   "listing_date": "2022-08-18",
   "listing_date_source": "한국예탁결제원 SEIBro",
-  "data_as_of": "2026-12-08",
+  "data_as_of": "2026-12-10",
   "first_month": "2022-09",
   "last_month": "2026-11",
   "monthly_return_count": 51,
@@ -45,21 +45,13 @@
       "상업적 서비스 전 데이터 제공자 이용조건과 재배포 권한을 다시 확인해야 합니다."
     ]
   },
-  "universe_rank": 139,
-  "market_value_krw_100m": 4582.0,
+  "universe_rank": 138,
+  "market_value_krw_100m": 4587.0,
   "latest_raw_close": {
-    "date": "2026-12-08",
-    "close": 112885.0
+    "date": "2026-12-10",
+    "close": 113010.0
   },
   "recent_raw_closes": [
-    {
-      "date": "2026-11-25",
-      "close": 117565.0
-    },
-    {
-      "date": "2026-11-26",
-      "close": 117475.0
-    },
     {
       "date": "2026-11-27",
       "close": 112700.0
@@ -91,60 +83,68 @@
     {
       "date": "2026-12-08",
       "close": 112885.0
+    },
+    {
+      "date": "2026-12-09",
+      "close": 113050.0
+    },
+    {
+      "date": "2026-12-10",
+      "close": 113010.0
     }
   ],
   "monthly_returns": [
     {
       "month": "2022-09",
-      "return": -0.008523175,
+      "return": -0.0085227597,
       "observation_date": "2022-09-30",
       "previous_observation_date": "2022-08-31"
     },
     {
       "month": "2022-10",
-      "return": -0.0045777313,
+      "return": -0.0045780664,
       "observation_date": "2022-10-31",
       "previous_observation_date": "2022-09-30"
     },
     {
       "month": "2022-11",
-      "return": 0.0056719678,
+      "return": 0.0056721372,
       "observation_date": "2022-11-30",
       "previous_observation_date": "2022-10-31"
     },
     {
       "month": "2022-12",
-      "return": 0.0119912093,
+      "return": 0.0119912083,
       "observation_date": "2022-12-29",
       "previous_observation_date": "2022-11-30"
     },
     {
       "month": "2023-01",
-      "return": 0.0233971201,
+      "return": 0.0233970352,
       "observation_date": "2023-01-31",
       "previous_observation_date": "2022-12-29"
     },
     {
       "month": "2023-02",
-      "return": 0.0008340818,
+      "return": 0.0008340008,
       "observation_date": "2023-02-28",
       "previous_observation_date": "2023-01-31"
     },
     {
       "month": "2023-03",
-      "return": 0.0152449741,
+      "return": 0.0152451374,
       "observation_date": "2023-03-31",
       "previous_observation_date": "2023-02-28"
     },
     {
       "month": "2023-04",
-      "return": 0.0027040038,
+      "return": 0.002703844,
       "observation_date": "2023-04-28",
       "previous_observation_date": "2023-03-31"
     },
     {
       "month": "2023-05",
-      "return": -0.0023595234,
+      "return": -0.002359444,
       "observation_date": "2023-05-31",
       "previous_observation_date": "2023-04-28"
     },
@@ -162,13 +162,13 @@
     },
     {
       "month": "2023-08",
-      "return": 0.0042261448,
+      "return": 0.0042262242,
       "observation_date": "2023-08-31",
       "previous_observation_date": "2023-07-28"
     },
     {
       "month": "2023-09",
-      "return": -0.0010998089,
+      "return": -0.0010998879,
       "observation_date": "2023-09-27",
       "previous_observation_date": "2023-08-31"
     },
@@ -180,19 +180,19 @@
     },
     {
       "month": "2023-11",
-      "return": 0.018178339,
+      "return": 0.0181784183,
       "observation_date": "2023-11-30",
       "previous_observation_date": "2023-10-31"
     },
     {
       "month": "2023-12",
-      "return": 0.0179479119,
+      "return": 0.0179479105,
       "observation_date": "2023-12-28",
       "previous_observation_date": "2023-11-30"
     },
     {
       "month": "2024-01",
-      "return": 0.0027304471,
+      "return": 0.0027303704,
       "observation_date": "2024-01-31",
       "previous_observation_date": "2023-12-28"
     },
@@ -204,13 +204,13 @@
     },
     {
       "month": "2024-03",
-      "return": 0.0068127668,
+      "return": 0.0068126907,
       "observation_date": "2024-03-29",
       "previous_observation_date": "2024-02-29"
     },
     {
       "month": "2024-04",
-      "return": 0.0001370682,
+      "return": 0.0001371438,
       "observation_date": "2024-04-30",
       "previous_observation_date": "2024-03-29"
     },
@@ -222,25 +222,25 @@
     },
     {
       "month": "2024-06",
-      "return": 0.0102703308,
+      "return": 0.0102704059,
       "observation_date": "2024-06-28",
       "previous_observation_date": "2024-05-31"
     },
     {
       "month": "2024-07",
-      "return": 0.0095363286,
+      "return": 0.0095361792,
       "observation_date": "2024-07-31",
       "previous_observation_date": "2024-06-28"
     },
     {
       "month": "2024-08",
-      "return": 0.0013366926,
+      "return": 0.0013366191,
       "observation_date": "2024-08-30",
       "previous_observation_date": "2024-07-31"
     },
     {
       "month": "2024-09",
-      "return": 0.0065856309,
+      "return": 0.0065858524,
       "observation_date": "2024-09-30",
       "previous_observation_date": "2024-08-30"
     },
@@ -252,37 +252,37 @@
     },
     {
       "month": "2024-11",
-      "return": 0.0141541902,
+      "return": 0.014154043,
       "observation_date": "2024-11-29",
       "previous_observation_date": "2024-10-31"
     },
     {
       "month": "2024-12",
-      "return": -0.0025296888,
+      "return": -0.0025294727,
       "observation_date": "2024-12-30",
       "previous_observation_date": "2024-11-29"
     },
     {
       "month": "2025-01",
-      "return": 0.0094010378,
+      "return": 0.0094008197,
       "observation_date": "2025-01-31",
       "previous_observation_date": "2024-12-30"
     },
     {
       "month": "2025-02",
-      "return": 0.0050681381,
+      "return": 0.0050683533,
       "observation_date": "2025-02-28",
       "previous_observation_date": "2025-01-31"
     },
     {
       "month": "2025-03",
-      "return": 0.0024567209,
+      "return": 0.0024565068,
       "observation_date": "2025-03-31",
       "previous_observation_date": "2025-02-28"
     },
     {
       "month": "2025-04",
-      "return": 0.0140261906,
+      "return": 0.0140262626,
       "observation_date": "2025-04-30",
       "previous_observation_date": "2025-03-31"
     },
@@ -294,25 +294,25 @@
     },
     {
       "month": "2025-06",
-      "return": 0.0015788401,
+      "return": 0.0015787699,
       "observation_date": "2025-06-30",
       "previous_observation_date": "2025-05-30"
     },
     {
       "month": "2025-07",
-      "return": 0.004394963,
+      "return": 0.0043950334,
       "observation_date": "2025-07-31",
       "previous_observation_date": "2025-06-30"
     },
     {
       "month": "2025-08",
-      "return": 0.0034039361,
+      "return": 0.0034040058,
       "observation_date": "2025-08-29",
       "previous_observation_date": "2025-07-31"
     },
     {
       "month": "2025-09",
-      "return": -0.0022526467,
+      "return": -0.0022527161,
       "observation_date": "2025-09-30",
       "previous_observation_date": "2025-08-29"
     },
@@ -403,7 +403,7 @@
   ],
   "month_end_quality": {
     "version": 1,
-    "checked_as_of": "2026-12-09",
+    "checked_as_of": "2026-12-10",
     "calendar": "XKRX",
     "calendar_source": "exchange_calendars 4.13.2",
     "expected_complete_month": "2026-11",
@@ -434,8 +434,8 @@
   "krw_comparable": true,
   "refresh": {
     "status": "collected",
-    "attempted_as_of": "2026-12-09",
-    "observation_as_of": "2026-12-08",
+    "attempted_as_of": "2026-12-10",
+    "observation_as_of": "2026-12-10",
     "expected_complete_month": "2026-11",
     "usable_last_month": "2026-11"
   }
