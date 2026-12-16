@@ -9,7 +9,7 @@
   "description": "순자산 상위 ETF #11 (수집 시점 시가총액 기준)",
   "listing_date": "2024-12-03",
   "listing_date_source": "Yahoo Finance 최초 거래일",
-  "data_as_of": "2026-12-15",
+  "data_as_of": "2026-12-16",
   "first_month": "2025-01",
   "last_month": "2026-11",
   "monthly_return_count": 23,
@@ -46,16 +46,12 @@
     ]
   },
   "universe_rank": 11,
-  "market_value_krw_100m": 47808.0,
+  "market_value_krw_100m": 48973.0,
   "latest_raw_close": {
-    "date": "2026-12-15",
-    "close": 13730.0
+    "date": "2026-12-16",
+    "close": 13840.0
   },
   "recent_raw_closes": [
-    {
-      "date": "2026-12-02",
-      "close": 15190.0
-    },
     {
       "date": "2026-12-03",
       "close": 15650.0
@@ -91,90 +87,94 @@
     {
       "date": "2026-12-15",
       "close": 13730.0
+    },
+    {
+      "date": "2026-12-16",
+      "close": 13840.0
     }
   ],
   "monthly_returns": [
     {
       "month": "2025-01",
-      "return": 0.0367243442,
+      "return": 0.0367245734,
       "observation_date": "2025-01-31",
       "previous_observation_date": "2024-12-30"
     },
     {
       "month": "2025-02",
-      "return": -0.0024736605,
+      "return": -0.0024737309,
       "observation_date": "2025-02-28",
       "previous_observation_date": "2025-01-31"
     },
     {
       "month": "2025-03",
-      "return": -0.0018371014,
+      "return": -0.00183682,
       "observation_date": "2025-03-31",
       "previous_observation_date": "2025-02-28"
     },
     {
       "month": "2025-04",
-      "return": 0.0167395093,
+      "return": 0.0167397891,
       "observation_date": "2025-04-30",
       "previous_observation_date": "2025-03-31"
     },
     {
       "month": "2025-05",
-      "return": 0.0534413803,
+      "return": 0.0534410805,
       "observation_date": "2025-05-30",
       "previous_observation_date": "2025-04-30"
     },
     {
       "month": "2025-06",
-      "return": 0.1389046452,
+      "return": 0.1389046269,
       "observation_date": "2025-06-30",
       "previous_observation_date": "2025-05-30"
     },
     {
       "month": "2025-07",
-      "return": 0.048335716,
+      "return": 0.0483354791,
       "observation_date": "2025-07-31",
       "previous_observation_date": "2025-06-30"
     },
     {
       "month": "2025-08",
-      "return": -0.0168445216,
+      "return": -0.0168443028,
       "observation_date": "2025-08-29",
       "previous_observation_date": "2025-07-31"
     },
     {
       "month": "2025-09",
-      "return": 0.0728339153,
+      "return": 0.0728339072,
       "observation_date": "2025-09-30",
       "previous_observation_date": "2025-08-29"
     },
     {
       "month": "2025-10",
-      "return": 0.1903343596,
+      "return": 0.1903344442,
       "observation_date": "2025-10-31",
       "previous_observation_date": "2025-09-30"
     },
     {
       "month": "2025-11",
-      "return": -0.0428217814,
+      "return": -0.0428221253,
       "observation_date": "2025-11-28",
       "previous_observation_date": "2025-10-31"
     },
     {
       "month": "2025-12",
-      "return": 0.0740997939,
+      "return": 0.0740999911,
       "observation_date": "2025-12-30",
       "previous_observation_date": "2025-11-28"
     },
     {
       "month": "2026-01",
-      "return": 0.2360483576,
+      "return": 0.2360482721,
       "observation_date": "2026-01-30",
       "previous_observation_date": "2025-12-30"
     },
     {
       "month": "2026-02",
-      "return": 0.1989531888,
+      "return": 0.1989532717,
       "observation_date": "2026-02-27",
       "previous_observation_date": "2026-01-30"
     },
@@ -235,7 +235,7 @@
   ],
   "month_end_quality": {
     "version": 1,
-    "checked_as_of": "2026-12-15",
+    "checked_as_of": "2026-12-16",
     "calendar": "XKRX",
     "calendar_source": "exchange_calendars 4.13.2",
     "expected_complete_month": "2026-11",
@@ -253,8 +253,8 @@
   "krw_comparable": true,
   "refresh": {
     "status": "collected",
-    "attempted_as_of": "2026-12-15",
-    "observation_as_of": "2026-12-15",
+    "attempted_as_of": "2026-12-16",
+    "observation_as_of": "2026-12-16",
     "expected_complete_month": "2026-11",
     "usable_last_month": "2026-11"
   }
