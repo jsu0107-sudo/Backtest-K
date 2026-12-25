@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-24T17:47:56Z",
+  "generated_at": "2026-12-25T17:49:02Z",
   "data_as_of": "2026-12-24",
   "provider_status": "provisional",
   "provider": "Naver ETF universe + Yahoo adjusted close + KSD listing date",
@@ -25,7 +25,7 @@
       "description": "한국 유가증권시장 종합주가지수(가격지수)",
       "file": "data/INDEX_KOSPI.json",
       "listing_date": "1996-12-11",
-      "data_as_of": "2026-12-23",
+      "data_as_of": "2026-12-24",
       "first_month": "1997-01",
       "last_month": "2026-11",
       "monthly_return_count": 359,
@@ -37,7 +37,7 @@
       "market_value_krw_100m": null,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -141,8 +141,8 @@
       "distribution_verification_status": "not_applicable_price_index",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
-        "observation_as_of": "2026-12-23",
+        "attempted_as_of": "2026-12-26",
+        "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
       }
@@ -169,7 +169,7 @@
       "market_value_krw_100m": null,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -309,7 +309,7 @@
       "distribution_verification_status": "not_applicable_price_index",
       "refresh": {
         "status": "retained",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "reason": "Yahoo chart returned fewer than three usable prices for ^KS200",
         "official_error": "KRX credential not configured",
         "observation_as_of": "2026-10-30",
@@ -340,7 +340,7 @@
       "market_value_krw_100m": null,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XNYS",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -359,7 +359,7 @@
       "distribution_verification_status": "not_applicable_price_index",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -387,7 +387,7 @@
       "market_value_krw_100m": 213028.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -419,7 +419,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -447,7 +447,7 @@
       "market_value_krw_100m": 212366.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -479,7 +479,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -507,7 +507,7 @@
       "market_value_krw_100m": 118820.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -526,7 +526,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -554,7 +554,7 @@
       "market_value_krw_100m": 118074.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -586,7 +586,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -614,7 +614,7 @@
       "market_value_krw_100m": 106297.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -646,7 +646,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -674,7 +674,7 @@
       "market_value_krw_100m": 98432.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -706,7 +706,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -734,7 +734,7 @@
       "market_value_krw_100m": 85610.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -766,7 +766,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -794,7 +794,7 @@
       "market_value_krw_100m": 64450.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -826,7 +826,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -854,7 +854,7 @@
       "market_value_krw_100m": 62122.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -886,7 +886,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -914,7 +914,7 @@
       "market_value_krw_100m": 58756.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -946,7 +946,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -974,7 +974,7 @@
       "market_value_krw_100m": 51330.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -993,7 +993,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1021,7 +1021,7 @@
       "market_value_krw_100m": 47385.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1053,7 +1053,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1081,7 +1081,7 @@
       "market_value_krw_100m": 47025.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1113,7 +1113,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1141,7 +1141,7 @@
       "market_value_krw_100m": 46204.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1173,7 +1173,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1201,7 +1201,7 @@
       "market_value_krw_100m": 39698.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1233,7 +1233,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1261,7 +1261,7 @@
       "market_value_krw_100m": 38213.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1293,7 +1293,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1321,7 +1321,7 @@
       "market_value_krw_100m": 38160.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1353,7 +1353,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1381,7 +1381,7 @@
       "market_value_krw_100m": 36483.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1400,7 +1400,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1428,7 +1428,7 @@
       "market_value_krw_100m": 36391.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1460,7 +1460,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1488,7 +1488,7 @@
       "market_value_krw_100m": 34179.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1520,7 +1520,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1548,7 +1548,7 @@
       "market_value_krw_100m": 33917.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1580,7 +1580,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1608,7 +1608,7 @@
       "market_value_krw_100m": 33730.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1640,7 +1640,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1668,7 +1668,7 @@
       "market_value_krw_100m": 32573.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1700,7 +1700,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1728,7 +1728,7 @@
       "market_value_krw_100m": 32561.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1760,7 +1760,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1788,7 +1788,7 @@
       "market_value_krw_100m": 32351.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1820,7 +1820,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1848,7 +1848,7 @@
       "market_value_krw_100m": 32189.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1880,7 +1880,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1908,7 +1908,7 @@
       "market_value_krw_100m": 27258.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1940,7 +1940,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -1968,7 +1968,7 @@
       "market_value_krw_100m": 26927.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -1987,7 +1987,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2015,7 +2015,7 @@
       "market_value_krw_100m": 26004.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2034,7 +2034,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2062,7 +2062,7 @@
       "market_value_krw_100m": 24614.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2081,7 +2081,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2109,7 +2109,7 @@
       "market_value_krw_100m": 23945.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2128,7 +2128,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2156,7 +2156,7 @@
       "market_value_krw_100m": 23126.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2188,7 +2188,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2216,7 +2216,7 @@
       "market_value_krw_100m": 22726.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2248,7 +2248,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2276,7 +2276,7 @@
       "market_value_krw_100m": 22656.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2308,7 +2308,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2336,7 +2336,7 @@
       "market_value_krw_100m": 22085.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2368,7 +2368,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2396,7 +2396,7 @@
       "market_value_krw_100m": 22026.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2428,7 +2428,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2456,7 +2456,7 @@
       "market_value_krw_100m": 21278.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2488,7 +2488,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2516,7 +2516,7 @@
       "market_value_krw_100m": 18544.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2548,7 +2548,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2576,7 +2576,7 @@
       "market_value_krw_100m": 17947.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2608,7 +2608,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2636,7 +2636,7 @@
       "market_value_krw_100m": 17232.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2668,7 +2668,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2696,7 +2696,7 @@
       "market_value_krw_100m": 16609.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2728,7 +2728,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2756,7 +2756,7 @@
       "market_value_krw_100m": 16245.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2775,7 +2775,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2803,7 +2803,7 @@
       "market_value_krw_100m": 16019.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2835,7 +2835,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2863,7 +2863,7 @@
       "market_value_krw_100m": 15636.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2895,7 +2895,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2923,7 +2923,7 @@
       "market_value_krw_100m": 15567.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -2955,7 +2955,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -2983,7 +2983,7 @@
       "market_value_krw_100m": 15519.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3015,7 +3015,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3043,7 +3043,7 @@
       "market_value_krw_100m": 15063.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3075,7 +3075,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3103,7 +3103,7 @@
       "market_value_krw_100m": 15001.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3135,7 +3135,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3163,7 +3163,7 @@
       "market_value_krw_100m": 14113.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3195,7 +3195,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3223,7 +3223,7 @@
       "market_value_krw_100m": 13783.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3255,7 +3255,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3283,7 +3283,7 @@
       "market_value_krw_100m": 13193.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3315,7 +3315,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3343,7 +3343,7 @@
       "market_value_krw_100m": 13113.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3375,7 +3375,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3403,7 +3403,7 @@
       "market_value_krw_100m": 12748.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3435,7 +3435,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3463,7 +3463,7 @@
       "market_value_krw_100m": 12606.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3495,7 +3495,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3523,7 +3523,7 @@
       "market_value_krw_100m": 12593.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3555,7 +3555,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3583,7 +3583,7 @@
       "market_value_krw_100m": 12558.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3602,7 +3602,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3630,7 +3630,7 @@
       "market_value_krw_100m": 12468.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3662,7 +3662,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3690,7 +3690,7 @@
       "market_value_krw_100m": 11814.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3722,7 +3722,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3750,7 +3750,7 @@
       "market_value_krw_100m": 11790.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3769,7 +3769,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3797,7 +3797,7 @@
       "market_value_krw_100m": 11768.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3829,7 +3829,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3857,7 +3857,7 @@
       "market_value_krw_100m": 11573.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3876,7 +3876,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3904,7 +3904,7 @@
       "market_value_krw_100m": 11398.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3936,7 +3936,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -3964,7 +3964,7 @@
       "market_value_krw_100m": 11112.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -3996,7 +3996,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4024,7 +4024,7 @@
       "market_value_krw_100m": 11065.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4056,7 +4056,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4084,7 +4084,7 @@
       "market_value_krw_100m": 10923.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4116,7 +4116,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4144,7 +4144,7 @@
       "market_value_krw_100m": 10792.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4163,7 +4163,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4191,7 +4191,7 @@
       "market_value_krw_100m": 10651.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4223,7 +4223,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4251,7 +4251,7 @@
       "market_value_krw_100m": 10622.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4283,7 +4283,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4311,7 +4311,7 @@
       "market_value_krw_100m": 10568.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4343,7 +4343,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4371,7 +4371,7 @@
       "market_value_krw_100m": 10430.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4390,7 +4390,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4418,7 +4418,7 @@
       "market_value_krw_100m": 10407.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4450,7 +4450,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4478,7 +4478,7 @@
       "market_value_krw_100m": 10247.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4497,7 +4497,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4525,7 +4525,7 @@
       "market_value_krw_100m": 10162.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4544,7 +4544,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4572,7 +4572,7 @@
       "market_value_krw_100m": 9940.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4604,7 +4604,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4632,7 +4632,7 @@
       "market_value_krw_100m": 9839.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4651,7 +4651,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4679,7 +4679,7 @@
       "market_value_krw_100m": 9815.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4711,7 +4711,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4739,7 +4739,7 @@
       "market_value_krw_100m": 9382.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4771,7 +4771,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4799,7 +4799,7 @@
       "market_value_krw_100m": 9373.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4831,7 +4831,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4859,7 +4859,7 @@
       "market_value_krw_100m": 9269.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4878,7 +4878,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4906,7 +4906,7 @@
       "market_value_krw_100m": 9264.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4925,7 +4925,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -4953,7 +4953,7 @@
       "market_value_krw_100m": 9084.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -4997,7 +4997,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5025,7 +5025,7 @@
       "market_value_krw_100m": 8970.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5057,7 +5057,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5085,7 +5085,7 @@
       "market_value_krw_100m": 8816.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5104,7 +5104,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5132,7 +5132,7 @@
       "market_value_krw_100m": 8487.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5164,7 +5164,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5192,7 +5192,7 @@
       "market_value_krw_100m": 8146.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5211,7 +5211,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5239,7 +5239,7 @@
       "market_value_krw_100m": 8082.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5258,7 +5258,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5286,7 +5286,7 @@
       "market_value_krw_100m": 8047.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5318,7 +5318,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5346,7 +5346,7 @@
       "market_value_krw_100m": 7868.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5378,7 +5378,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5406,7 +5406,7 @@
       "market_value_krw_100m": 7628.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5425,7 +5425,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5453,7 +5453,7 @@
       "market_value_krw_100m": 7484.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5485,7 +5485,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5513,7 +5513,7 @@
       "market_value_krw_100m": 7442.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5545,7 +5545,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5573,7 +5573,7 @@
       "market_value_krw_100m": 7415.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5605,7 +5605,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5633,7 +5633,7 @@
       "market_value_krw_100m": 7401.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5652,7 +5652,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5680,7 +5680,7 @@
       "market_value_krw_100m": 7383.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5712,7 +5712,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5740,7 +5740,7 @@
       "market_value_krw_100m": 7320.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5772,7 +5772,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5800,7 +5800,7 @@
       "market_value_krw_100m": 7309.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5819,7 +5819,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5847,7 +5847,7 @@
       "market_value_krw_100m": 7270.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5879,7 +5879,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5907,7 +5907,7 @@
       "market_value_krw_100m": 7264.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5939,7 +5939,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -5967,7 +5967,7 @@
       "market_value_krw_100m": 7118.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -5986,7 +5986,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6014,7 +6014,7 @@
       "market_value_krw_100m": 7003.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6033,7 +6033,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6061,7 +6061,7 @@
       "market_value_krw_100m": 6933.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6093,7 +6093,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6121,7 +6121,7 @@
       "market_value_krw_100m": 6869.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6140,7 +6140,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6168,7 +6168,7 @@
       "market_value_krw_100m": 6747.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6187,7 +6187,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6215,7 +6215,7 @@
       "market_value_krw_100m": 6685.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6247,7 +6247,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6275,7 +6275,7 @@
       "market_value_krw_100m": 6669.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6307,7 +6307,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6335,7 +6335,7 @@
       "market_value_krw_100m": 6606.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6354,7 +6354,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6382,7 +6382,7 @@
       "market_value_krw_100m": 6442.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6414,7 +6414,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6442,7 +6442,7 @@
       "market_value_krw_100m": 6307.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6474,7 +6474,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6502,7 +6502,7 @@
       "market_value_krw_100m": 6269.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6521,7 +6521,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6549,7 +6549,7 @@
       "market_value_krw_100m": 6245.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6581,7 +6581,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6609,7 +6609,7 @@
       "market_value_krw_100m": 6060.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6635,7 +6635,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6663,7 +6663,7 @@
       "market_value_krw_100m": 6001.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6695,7 +6695,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6723,7 +6723,7 @@
       "market_value_krw_100m": 5915.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6755,7 +6755,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6783,7 +6783,7 @@
       "market_value_krw_100m": 5772.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6802,7 +6802,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6830,7 +6830,7 @@
       "market_value_krw_100m": 5738.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6874,7 +6874,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6902,7 +6902,7 @@
       "market_value_krw_100m": 5724.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6921,7 +6921,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -6949,7 +6949,7 @@
       "market_value_krw_100m": 5689.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -6981,7 +6981,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7009,7 +7009,7 @@
       "market_value_krw_100m": 5678.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7041,7 +7041,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7069,7 +7069,7 @@
       "market_value_krw_100m": 5631.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7101,7 +7101,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7129,7 +7129,7 @@
       "market_value_krw_100m": 5630.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7161,7 +7161,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7189,7 +7189,7 @@
       "market_value_krw_100m": 5627.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7221,7 +7221,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7249,7 +7249,7 @@
       "market_value_krw_100m": 5568.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7281,7 +7281,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7309,7 +7309,7 @@
       "market_value_krw_100m": 5506.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7328,7 +7328,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7356,7 +7356,7 @@
       "market_value_krw_100m": 5330.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7388,7 +7388,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7416,7 +7416,7 @@
       "market_value_krw_100m": 5312.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7448,7 +7448,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7476,7 +7476,7 @@
       "market_value_krw_100m": 5250.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7495,7 +7495,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7523,7 +7523,7 @@
       "market_value_krw_100m": 5204.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7542,7 +7542,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7570,7 +7570,7 @@
       "market_value_krw_100m": 4969.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7602,7 +7602,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7630,7 +7630,7 @@
       "market_value_krw_100m": 4944.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7662,7 +7662,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7690,7 +7690,7 @@
       "market_value_krw_100m": 4923.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7722,7 +7722,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7750,7 +7750,7 @@
       "market_value_krw_100m": 4760.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7769,7 +7769,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7797,7 +7797,7 @@
       "market_value_krw_100m": 4747.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7829,7 +7829,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7857,7 +7857,7 @@
       "market_value_krw_100m": 4747.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7876,7 +7876,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7904,7 +7904,7 @@
       "market_value_krw_100m": 4713.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7936,7 +7936,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -7964,7 +7964,7 @@
       "market_value_krw_100m": 4703.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -7990,7 +7990,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8018,7 +8018,7 @@
       "market_value_krw_100m": 4680.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8050,7 +8050,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8078,7 +8078,7 @@
       "market_value_krw_100m": 4585.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8110,7 +8110,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8138,7 +8138,7 @@
       "market_value_krw_100m": 4573.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8157,7 +8157,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8185,7 +8185,7 @@
       "market_value_krw_100m": 4531.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8204,7 +8204,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8232,7 +8232,7 @@
       "market_value_krw_100m": 4487.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8251,7 +8251,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8279,7 +8279,7 @@
       "market_value_krw_100m": 4467.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8311,7 +8311,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8339,7 +8339,7 @@
       "market_value_krw_100m": 4455.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8371,7 +8371,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8399,7 +8399,7 @@
       "market_value_krw_100m": 4401.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8431,7 +8431,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8459,7 +8459,7 @@
       "market_value_krw_100m": 4400.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8491,7 +8491,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8519,7 +8519,7 @@
       "market_value_krw_100m": 4387.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8538,7 +8538,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8566,7 +8566,7 @@
       "market_value_krw_100m": 4320.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8598,7 +8598,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8626,7 +8626,7 @@
       "market_value_krw_100m": 4272.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8645,7 +8645,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
@@ -8673,7 +8673,7 @@
       "market_value_krw_100m": 4259.0,
       "month_end_quality": {
         "version": 1,
-        "checked_as_of": "2026-12-25",
+        "checked_as_of": "2026-12-26",
         "calendar": "XKRX",
         "calendar_source": "exchange_calendars 4.13.2",
         "expected_complete_month": "2026-11",
@@ -8759,7 +8759,7 @@
       "distribution_verification_status": "provider_adjusted_not_independently_reconciled",
       "refresh": {
         "status": "collected",
-        "attempted_as_of": "2026-12-25",
+        "attempted_as_of": "2026-12-26",
         "observation_as_of": "2026-12-24",
         "expected_complete_month": "2026-11",
         "usable_last_month": "2026-11"
